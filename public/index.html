@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Tiny Tank</title>
+<meta name="description" content="A pygmy hippo was born at the Toronto Zoo on 2 August 2026. She still doesn't have a name. $TINYTANK on Solana.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tiny Tank">
+<meta property="og:description" content="Born 2 August 2026. Still doesn't have a name, so we gave her one.">
+<!-- Swap these two for absolute URLs (https://yourdomain.com/assets/banner.jpg) before launch.
+     X and Telegram will not render a relative og:image. -->
+<meta property="og:image" content="assets/banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="assets/banner.jpg">
+
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap site-head__inner">
+    <a class="brand" href="#top">
+      <img src="assets/logo.jpg" alt="" width="48" height="48">
+      <span>Tiny Tank</span>
+    </a>
+
+    <nav class="nav" aria-label="Sections">
+      <a href="#video">Video</a>
+      <a href="#story">Her story</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#buy">How to buy</a>
+      <a href="#tokenomics">Tokenomics</a>
+    </nav>
+
+    <a class="btn btn--yellow" href="https://pump.fun/coin/AA3VLt3muGJiXedDaMnkcst3pfjrg1JBxgHVSdSbpump" target="_blank" rel="noopener">Buy now</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ Hero ============ -->
+<section class="band hero">
+  <div class="wrap hero__inner">
+
+    <!-- hand drawn pointers -->
+    <svg class="doodle doodle--left" viewBox="0 0 130 100" aria-hidden="true">
+      <path d="M10 12 C46 8 92 28 112 74" />
+      <path d="M114 54 L112 76 L94 63" />
+    </svg>
+    <svg class="doodle doodle--right" viewBox="0 0 130 100" aria-hidden="true">
+      <path d="M120 12 C84 8 38 28 18 74" />
+      <path d="M16 54 L18 76 L36 63" />
+    </svg>
+
+    <figure class="sticker">
+      <img src="assets/logo.jpg" alt="A newborn pygmy hippo standing on straw with her mouth wide open, traced in golden light." width="1254" height="1254" fetchpriority="high">
+    </figure>
+
+    <h1 class="wordmark">Tiny Tank</h1>
+    <p class="hero__sub">The Pygmy Hippo</p>
+
+    <p class="hero__line">
+      Born at the Toronto Zoo on 2 August 2026. Up and walking within minutes.
+      The zoo still hasn't named her, so we did.
+    </p>
+
+    <div class="ca">
+      <div>
+        <p class="ca__label">$TINYTANK contract</p>
+        <p class="ca__value" id="ca">AA3VLt3muGJiXedDaMnkcst3pfjrg1JBxgHVSdSbpump</p>
+      </div>
+      <button class="btn btn--yellow btn--sm" type="button" data-copy="#ca"><span>Copy</span></button>
+    </div>
+
+    <div class="row row--center">
+      <a class="btn btn--yellow btn--lg" href="https://pump.fun/coin/AA3VLt3muGJiXedDaMnkcst3pfjrg1JBxgHVSdSbpump" target="_blank" rel="noopener">Buy on pump.fun</a>
+      <a class="btn btn--white btn--lg" href="#video">Watch her arrive</a>
+    </div>
+  </div>
+
+  <div class="straw" aria-hidden="true"></div>
+</section>
+
+<!-- ============ Crossing strips ============ -->
+<!-- <div class="strips" aria-hidden="true">
+  <div class="strip strip--yellow">
+    <div class="strip__track">
+      <span>Zero tax</span><span>Community owned</span><span>Pump.fun standard</span><span>Still no name</span>
+      <span>Zero tax</span><span>Community owned</span><span>Pump.fun standard</span><span>Still no name</span>
+    </div>
+  </div>
+  <div class="strip strip--pink">
+    <div class="strip__track">
+      <span>The pygmy hippo</span><span>$TINYTANK</span><span>Born 2 August 2026</span><span>Move over Moo Deng</span>
+      <span>The pygmy hippo</span><span>$TINYTANK</span><span>Born 2 August 2026</span><span>Move over Moo Deng</span>
+    </div>
+  </div>
+</div> -->
+
+<!-- ============ Live numbers ============
+     Everything in here is written by script.js from the
+     Dexscreener API and refreshed every 30 seconds. The
+     dashes are what you see if the call fails. -->
+<section class="band stats" id="stats">
+  <div class="wrap">
+    <p class="stats__live"><i></i> <span data-stat="status">Loading live data</span></p>
+
+    <ul class="stats__row">
+      <li><b data-stat="mcap">--</b><span>Market cap</span></li>
+      <li><b data-stat="vol">--</b><span>Volume, 24h</span></li>
+      <li><b data-stat="liq">--</b><span>Liquidity</span></li>
+      <li><b data-stat="change">--</b><span>Price, 24h</span></li>
+    </ul>
+
+    <div class="pressure">
+      <div class="pressure__bar" role="img" aria-label="Share of buys against sells in the last 24 hours">
+        <span class="pressure__buys" data-stat="buyshare"></span>
+      </div>
+      <p class="pressure__legend">
+        <b data-stat="buys">--</b> buys against <b data-stat="sells">--</b> sells in 24 hours
+      </p>
+    </div>
+
+    <div class="row row--center stats__cta">
+      <a class="btn btn--yellow" href="https://dexscreener.com/solana/AA3VLt3muGJiXedDaMnkcst3pfjrg1JBxgHVSdSbpump" target="_blank" rel="noopener">Live chart</a>
+      <a class="btn btn--white" href="https://jup.ag/swap/SOL-AA3VLt3muGJiXedDaMnkcst3pfjrg1JBxgHVSdSbpump" target="_blank" rel="noopener">Swap on Jupiter</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Video ============ -->
+<section class="band" id="video">
+  <div class="wrap video">
+    <div>
+      <h2>Straight to her feet</h2>
+      <p class="lead">
+        Pygmy hippo calves can walk the moment they are born. This one went looking for
+        something to shout at.
+      </p>
+      <p class="lead">
+        The Toronto Zoo posted the first footage on the day they announced her.
+      </p>
+      <a class="btn btn--pink" href="https://x.com/TheTorontoZoo/status/2084943260884066354" target="_blank" rel="noopener">Open on X</a>
+    </div>
+
+    <!-- Embedded straight from the zoo's own post, so the video is not hosted here.
+         If widgets.js is blocked the blockquote below still reads as a quote with a link. -->
+    <div class="tweet">
+      <blockquote class="twitter-tweet" data-width="550" data-dnt="true" data-theme="light"><p lang="en" dir="ltr">We have some big, little exciting news to share 📣<br><br>Your Toronto Zoo is thrilled to announce the birth of a female endangered pygmy hippo calf 🍼🦛<br><br>Read more ⬇️<a href="https://t.co/pBT9UQ3F3T">https://t.co/pBT9UQ3F3T</a></p><cite>The Toronto Zoo (@TheTorontoZoo), <a href="https://x.com/TheTorontoZoo/status/2084943260884066354?ref_src=twsrc%5Etfw">5 August 2026</a></cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Her story ============ -->
+<section class="band" id="story">
+  <div class="wrap story">
+    <div>
+      <h2>Move over, Moo Deng</h2>
+      <p>
+        On 2 August 2026 a female pygmy hippo was born at the Toronto Zoo to Kindia, aged 20,
+        and Harvey, aged 31. She had the run of her enclosure by the end of the day.
+      </p>
+      <p>
+        Pygmy hippos are endangered. Between 2,000 and 3,000 are left in the wild, which makes
+        her about as rare as an animal gets.
+      </p>
+      <p>
+        She doesn't have a name yet. Until the zoo picks one, she's $TINYTANK.
+      </p>
+
+      <dl class="facts">
+        <div><dt>Born</dt><dd>2 August 2026</dd></div>
+        <div><dt>Where</dt><dd>Toronto Zoo</dd></div>
+        <div><dt>Parents</dt><dd>Kindia and Harvey</dd></div>
+        <div><dt>Name</dt><dd>Still undecided</dd></div>
+      </dl>
+    </div>
+
+    <div class="snaps">
+      <figure class="snap snap--left">
+        <img src="assets/image1.jpg" alt="Kindia resting on straw beside her newborn calf." width="1200" height="1200" loading="lazy">
+        <figcaption>Kindia and her calf, hours old</figcaption>
+      </figure>
+      <figure class="snap snap--right">
+        <img src="assets/image2.jpg" alt="The pygmy hippo calf standing on straw with her mouth wide open." width="1200" height="1200" loading="lazy">
+        <figcaption>Full volume</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Gallery ============
+     Placeholder tiles until there is something to put in them.
+     Edit the labels to match what you actually plan to ship,
+     then swap a tile for <img> as each one lands. -->
+<section class="band" id="gallery">
+  <div class="wrap">
+    <h2>Gallery</h2>
+    <p class="lead">Stickers, wallpapers and every photo of her we can get our hands on.</p>
+
+    <div class="gallery">
+      <figure class="tile"><b>?</b><span>Sticker pack</span></figure>
+      <figure class="tile"><b>?</b><span>PFP maker</span></figure>
+      <figure class="tile"><b>?</b><span>Wallpapers</span></figure>
+      <figure class="tile"><b>?</b><span>Meme templates</span></figure>
+      <figure class="tile"><b>?</b><span>More photos</span></figure>
+      <figure class="tile"><b>?</b><span>Merch</span></figure>
+
+      <p class="stamp">Coming soon!</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ How to buy ============ -->
+<section class="band" id="buy">
+  <div class="wrap">
+    <h2>How to buy</h2>
+    <p class="lead">Four steps, about five minutes if you're starting from nothing.</p>
+
+    <ol class="steps">
+      <li>
+        <h3>Get a wallet</h3>
+        <p>Install <a href="https://phantom.app" target="_blank" rel="noopener">Phantom</a> or
+        <a href="https://solflare.com" target="_blank" rel="noopener">Solflare</a>. Write the seed
+        phrase on paper and never type it anywhere.</p>
+      </li>
+      <li>
+        <h3>Add SOL</h3>
+        <p>Buy SOL in the wallet or send it from an exchange. Keep a little spare for fees.</p>
+      </li>
+      <li>
+        <h3>Swap</h3>
+        <p>Open pump.fun or Jupiter, paste the contract address, and confirm. Check the address
+        character by character, because fakes are everywhere.</p>
+      </li>
+      <li>
+        <h3>Hold</h3>
+        <p>Then come be loud about it on X and Telegram. That is the whole job.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ Tokenomics ============ -->
+<section class="band" id="tokenomics">
+  <div class="wrap">
+    <h2>Tokenomics</h2>
+    <p class="lead">Standard pump.fun mechanics. No team allocation, no vesting, nothing to read.</p>
+
+    <!-- pump.fun defaults, change if your launch differs -->
+    <ul class="spec">
+      <li><b>$TINYTANK</b><span>Ticker</span></li>
+      <li><b>1,000,000,000</b><span>Total supply</span></li>
+      <li><b>0 / 0</b><span>Buy and sell tax</span></li>
+      <li><b>Burned</b><span>Liquidity</span></li>
+      <li><b>None</b><span>Team wallet</span></li>
+    </ul>
+
+    <div class="ca ca--wide">
+      <div>
+        <p class="ca__label">$TINYTANK contract</p>
+        <p class="ca__value" id="ca2">AA3VLt3muGJiXedDaMnkcst3pfjrg1JBxgHVSdSbpump</p>
+      </div>
+      <button class="btn btn--yellow btn--sm" type="button" data-copy="#ca2"><span>Copy</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Socials ============ -->
+<section class="band socials" id="socials">
+  <div class="wrap">
+    <h2>Come say hi</h2>
+
+    <!-- TODO: replace the X and Telegram links with the real handles -->
+    <div class="row row--center">
+      <a class="btn btn--white btn--lg" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-7.1 8.1L23.2 22h-6.5l-5.1-6.7L5.8 22H2.7l7.6-8.7L1.4 2h6.7l4.6 6.1zm-1.1 18h1.7L7.3 3.7H5.5z"/></svg>
+        X
+      </a>
+      <a class="btn btn--white btn--lg" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 12.7l-4.8-1.5c-1-.3-1-1 .2-1.5l18.8-7.3c.9-.3 1.7.2 1.5 1.9z"/></svg>
+        Telegram
+      </a>
+      <a class="btn btn--white btn--lg" href="https://dexscreener.com/solana/AA3VLt3muGJiXedDaMnkcst3pfjrg1JBxgHVSdSbpump" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18v2H3zM5 11h3v7H5zm5.5-6h3v13h-3zM16 8h3v10h-3z"/></svg>
+        Dexscreener
+      </a>
+      <a class="btn btn--white btn--lg" href="https://pump.fun/coin/AA3VLt3muGJiXedDaMnkcst3pfjrg1JBxgHVSdSbpump" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 9v13h6v-7h6v7h6V9z"/></svg>
+        pump.fun
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>
+      $TINYTANK is a meme coin with no intrinsic value and no expectation of financial return.
+      Nothing here is financial advice. Buy only what you can afford to lose.
+    </p>
+    <p>
+      Not affiliated with or endorsed by the Toronto Zoo, Moo Deng, or any hippopotamus.
+      Birth details and video from the
+      <a href="https://www.torontozoo.com/mediaroom/press2026/20260805-pygmy-hippo-calf" target="_blank" rel="noopener">Toronto Zoo</a>,
+      whose post is embedded above.
+      <!-- TODO: add a credit line for the three photos once you know where they came from. -->
+    </p>
+    <p class="site-foot__mark">© 2026 Tiny Tank</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script async src="https://platform.twitter.com/widgets.js"></script>
+</body>
+</html>
